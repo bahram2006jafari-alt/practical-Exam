@@ -1,0 +1,8 @@
+01 Task Manager — initial state
+02 Task Manager — after adding and completing tasks
+03 Product Explorer — initial state
+04 Product Explorer — product-details modal
+05 Product Explorer — filtered results and open cart
+06 Registration — initial state
+07 Registration — validation errors
+08 Registration — successful submission modal
